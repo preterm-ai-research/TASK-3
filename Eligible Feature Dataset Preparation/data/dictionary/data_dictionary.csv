@@ -1,0 +1,229 @@
+﻿field_name,start_position,end_position,length,description
+DOB_YY,9,12,4,Birth Year
+DOB_MM,13,14,2,Birth Month
+DOB_TT,19,22,4,Time of Birth
+DOB_WK,23,23,1,Birth Day of Week
+OCTERR,24,25,2,Mother’s Occurrence Territory/Possession
+OCNTYFIPS,28,30,3,Occurrence FIPS County
+OCNTYPOP,31,31,1,Occurrence County Pop
+BFACIL,32,32,1,Birth Place
+F_BFACIL,33,33,1,Reporting Flag for Birth Place
+BFACIL3,50,50,1,Birth Place Recode
+MAGE_IMPFLG,73,73,1,Mother’s Age Imputed
+MAGE_REPFLG,74,74,1,Reported Age of Mother Used Flag
+MAGER,75,76,2,Mother’s Single Years of Age
+MAGER14,77,78,2,Mother’s Age Recode 14
+MAGER9,79,79,1,Mother’s Age Recode 9
+MBCNTRY,80,81,2,Mother’s Birth Country
+MBSTATE_REC,84,84,1,Mother’s Nativity
+MRTERR,89,90,2,Mother’s Residence Territory
+RCNTY,91,93,3,Residence FIPS county
+RCNTY_POP,99,99,1,Population of Residence County
+RECTYPE,103,103,1,Record Type
+RESTATUS,104,104,1,Residence Status
+MRACE31,105,106,2,Mother’s Race Recode 31
+MRACE6,107,107,1,Mother’s Race Recode 6
+MRACE15,108,109,2,Mother’s Race Recode 15
+MRACEIMP,111,111,1,Mother’s Race Imputed Flag
+MHISPX,112,112,1,Mother’s Hispanic Origin
+MHISP_R,115,115,1,Mother’s Hispanic Origin Recode
+F_MHISP,116,116,1,Reporting Flag for Mother’s Origin
+MRACEHISP,117,117,1,Mother’s Race/Hispanic Origin
+MAR_P,119,119,1,Paternity Acknowledged
+DMAR,120,120,1,Marital Status
+MAR_IMP,121,121,1,Mother’s Marital Status Imputed
+F_MAR_P,123,123,1,Reporting Flag for Paternity Acknowledged
+MEDUC,124,124,1,Mother’s Education
+F_MEDUC,126,126,1,Reporting Flag for Education of Mother
+F_MBCntry,127,127,1,Reporting Flag for Mother’s Birth Country
+FAGERPT_FLG,142,142,1,Father’s Reported Age Used
+FAGECOMB,147,148,2,Father’s Combined Age
+FAGEREC11,149,150,2,Father’s Age Recode 11
+FRACE31,151,152,2,Father’s Race Recode 31
+FRACE6,153,153,1,Father’s Race Recode 6
+FRACE15,154,155,2,Father’s Race Recode 15
+FHISPX,159,159,1,Father’s Hispanic Origin
+FHISP_R,160,160,1,Father’s Hispanic Origin Recode
+F_FHISP,161,161,1,Reporting Flag for Father’s Origin
+FRACEHISP,162,162,1,Father’s Race/Hispanic Origin
+FEDUC,163,163,1,Father’s Education
+f_FEDUC,165,165,1,Reporting Flag for Education of Father
+PRIORLIVE,171,172,2,Prior Births Now Living
+PRIORDEAD,173,174,2,Prior Births Now Dead
+PRIORTERM,175,176,2,Prior Other Terminations
+LBO_REC,179,179,1,Live Birth Order Recode
+TBO_REC,182,182,1,Total Birth Order Recode
+ILLB_R,198,200,3,Interval Since Last Live Birth Recode
+ILLB_R11,201,202,2,Interval Since Last Live Birth Recode 11
+ILOP_R,206,208,3,Interval Since Last Other Pregnancy Recode
+ILOP_R11,209,210,2,Interval Since Last Other Pregnancy Recode 11
+ILP_R,214,216,3,Interval Since Last Pregnancy Recode
+ILP_R11,217,218,2,Interval Since Last Pregnancy Recode 11
+F_OTno,219,219,1,Reporting Flag for Prior Other Terminations
+F_TBO,220,220,1,Reporting Flag for Total Birth Order
+F_ILOO,221,221,1,Reporting Flag for Interval Since Last Other Outcome
+F_ILP,222,222,1,Reporting Flag for Interval Since Last Pregnancy
+PRECARE,224,225,2,Month Prenatal Care Began
+F_MPCB,226,226,1,Reporting Flag for Month Prenatal Care Began
+PRECARE5,227,227,1,Month Prenatal Care Began Recode
+PREVIS,238,239,2,Number of Prenatal Visits
+PREVIS_REC,242,243,2,Number of Prenatal Visits Recode
+F_TPCV,244,244,1,Reporting Flag for Total Prenatal Care Visits
+WIC,251,251,1,WIC
+F_WIC,252,252,1,Reporting Flag for WIC
+M_Ht_In,280,281,2,Mother’s Height in Total Inches
+F_M_HT,282,282,1,Reporting Flag for Mother’s Height
+BMI,283,286,4,Body Mass Index
+BMI_R,287,287,1,Body Mass Index Recode
+PWgt_R,292,294,3,Pre-pregnancy Weight Recode
+F_PWGT,295,295,1,Reporting Flag for Pre-pregnancy Weight
+DWgt_R,299,301,3,Delivery Weight Recode
+F_DWGT,303,303,1,Reporting Flag for Delivery Weight
+WTGAIN,304,305,2,Weight Gain
+WTGAIN_REC,306,306,1,Weight Gain Recode
+F_WTGAIN,307,307,1,Reporting Flag for Weight Gain
+RF_PDIAB,313,313,1,Pre-pregnancy Diabetes
+RF_GDIAB,314,314,1,Gestational Diabetes
+RF_PHYPE,315,315,1,Pre-pregnancy Hypertension
+RF_GHYPE,316,316,1,Gestational Hypertension
+RF_EHYPE,317,317,1,Hypertension Eclampsia
+RF_PPTERM,318,318,1,Previous Preterm Birth
+F_RF_PDIAB,319,319,1,Reporting Flag for Pre-pregnancy Diabetes
+F_RF_GDIAB,320,320,1,Reporting Flag for Gestational Diabetes
+F_RF_PHYPER,321,321,1,Reporting Flag for Pre-pregnancy Hypertension
+F_RF_GHYPER,322,322,1,Reporting Flag for Gestational Hypertension
+F_RF_ECLAMP,323,323,1,Reporting Flag for Hypertension Eclampsia
+F_RF_PPB,324,324,1,Reporting Flag for Previous Preterm Birth
+RF_INFTR,325,325,1,Infertility Treatment Used
+RF_FEDRG,326,326,1,Fertility Enhancing Drugs
+RF_ARTEC,327,327,1,Asst. Reproductive Technology
+f_RF_INFT,328,328,1,Reporting Flag for Infertility Treatment
+F_RF_INF_DRG,329,329,1,Reporting Flag for Fertility Enhance Drugs
+F_RF_INF_ART,330,330,1,Reporting Flag for Reproductive Technology
+RF_CESAR,331,331,1,Previous Cesarean
+RF_CESARN,332,333,2,Number of Previous Cesareans
+F_RF_CESAR,335,335,1,Reporting Flag for Previous Cesarean
+F_RF_NCESAR,336,336,1,Reporting Flag for Number of Previous Cesareans
+NO_RISKS,337,337,1,No Risk Factors Reported
+IP_GON,343,343,1,Gonorrhea
+IP_SYPH,344,344,1,Syphilis
+IP_CHLAM,345,345,1,Chlamydia
+IP_HEPB,346,346,1,Hepatitis B
+IP_HEPC,347,347,1,Hepatitis C
+F_IP_GONOR,348,348,1,Reporting Flag for Gonorrhea
+F_IP_SYPH,349,349,1,Reporting Flag for Syphilis
+F_IP_CHLAM,350,350,1,Reporting Flag for Chlamydia
+F_IP_HEPATB,351,351,1,Reporting Flag for Hepatitis B
+F_IP_HEPATC,352,352,1,Reporting Flag for Hepatitis C
+NO_INFEC,353,353,1,No Infections Reported
+OB_ECVS,360,360,1,Successful External Cephalic Version
+OB_ECVF,361,361,1,Failed External Cephalic Version
+F_OB_SUCC,363,363,1,Reporting Flag for Successful External Cephalic Version0
+F_OB_FAIL,364,364,1,Reporting Flag for Failed External Cephalic Version
+LD_INDL,383,383,1,Induction of Labor
+LD_AUGM,384,384,1,Augmentation of Labor
+LD_STER,385,385,1,Steroids
+LD_ANTB,386,386,1,Antibiotics
+LD_CHOR,387,387,1,Chorioamnionitis
+LD_ANES,388,388,1,Anesthesia
+F_LD_INDL,389,389,1,Reporting Flag for Induction of Labor
+F_LD_AUGM,390,390,1,Reporting Flag for Augmentation of Labor
+F_LD_STER,391,391,1,Reporting Flag for Steroids
+F_LD_ANTB,392,392,1,Reporting Flag for Antibiotics
+F_LD_CHOR,393,393,1,Reporting Flag for Chorioamnionitis
+F_LD_ANES,394,394,1,Reporting Flag for Anesthesia
+NO_LBRDLV,395,395,1,No Characteristics of Labor Reported
+ME_PRES,401,401,1,Fetal Presentation at Delivery
+ME_ROUT,402,402,1,Final Route & Method of Delivery
+ME_TRIAL,403,403,1,Trial of Labor Attempted (if cesarean)
+F_ME_PRES,404,404,1,Reporting Flag for Fetal Presentation
+F_ME_ROUT,405,405,1,Reporting Flag for Final Route and Method of Deliver
+F_ME_TRIAL,406,406,1,Reporting Flag for Trial of Labor Attempted
+RDMETH_REC,407,407,1,Delivery Method Recode
+DMETH_REC,408,408,1,Delivery Method Recode
+F_DMETH_REC,409,409,1,Reporting Flag for Method of Delivery Recode
+MM_MTR,415,415,1,Maternal Transfusion
+MM_PLAC,416,416,1,Perineal Laceration
+MM_RUPT,417,417,1,Ruptured Uterus
+MM_UHYST,418,418,1,Unplanned Hysterectomy
+MM_AICU,419,419,1,Admit to Intensive Care
+F_MM_MTR,421,421,1,Reporting Flag for Maternal Transfusion
+F_MM_,422,422,1,PLAC Reporting Flag for Perineal Laceration
+F_MM_RUPT,423,423,1,Reporting Flag for Ruptured Uterus
+F_MM_UHYST,424,424,1,Reporting Flag for Unplanned Hysterectomy
+F_MM_AICU,425,425,1,Reporting Flag for Admission to Intensive Care
+NO_MMORB,427,427,1,No Maternal Morbidity Reported
+ATTEND,433,433,1,Attendant at Birth
+MTRAN,434,434,1,Mother Transferred
+PAY,435,435,1,Payment Source for Delivery
+PAY_REC,436,436,1,Payment Recode
+F_PAY,437,437,1,Reporting Flag for Source of Payment
+F_PAY_REC,438,438,1,Reporting Flag for Payment Recode
+F_ATTEND,439,439,1,Reporting Flag for Attendant
+APGAR5,444,445,2,Five Minute APGAR Score
+APGAR5R,446,446,1,Five Minute APGAR Recode
+F_APGAR5,447,447,1,Reporting Flag for Five minute APGAR
+APGAR10,448,449,2,Ten Minute APGAR Score
+APGAR10R,450,450,1,Ten Minute APGAR Recode
+DPLURAL,454,454,1,Plurality Recode
+IMP_PLUR,456,456,1,Plurality Imputed
+SETORDER_R,459,459,1,Set Order Recode
+SEX,475,475,1,Sex of Infant
+IMP_SEX,476,476,1,Imputed Sex
+DLMP_MM,477,478,2,Last Normal Menses Month
+DLMP_YY,481,484,4,Last Normal Menses Year
+COMPGST_IMP,488,488,1,Combined Gestation Imputation Flag
+OBGEST_FLG,489,489,1,Obstetric Estimate of Gestation Used Flag
+COMBGEST,490,491,2,Combined Gestation – Detail in Weeks
+GESTREC10,492,493,2,Combined Gestation Recode 10
+GESTREC3,494,494,1,Combined Gestation Recode 3
+LMPUSED,498,498,1,Combined Gestation Used Flag
+OEGest_Comb,499,500,2,Obstetric Estimate Edited
+OEGest_R10,501,502,2,Obstetric Estimate Recode10
+OEGest_R3,503,503,1,Obstetric Estimate Recode 3
+DBWT,504,507,4,Birth Weight – Detail in Grams (Edited)
+BWTR12,509,510,2,Birth Weight Recode 12
+BWTR4,511,511,1,Birth Weight Recode 4
+F_LMPyy,512,512,1,Reporting Flag for Date of Last Normal Menses Year
+AB_AVEN1,517,517,1,Assisted Ventilation (immediately)
+AB_AVEN6,518,518,1,Assisted Ventilation > 6 hrs
+AB_NICU,519,519,1,Admission to NICU
+AB_SURF,520,520,1,Surfactant
+AB_ANTI,521,521,1,Antibiotics for Newborn
+AB_SEIZ,522,522,1,Seizures
+F_AB_VENT,524,524,1,Reporting Flag for Assisted Ventilation (immediately)
+F_AB_VENT6,525,525,1,Reporting Flag for Assisted Ventilation >6 hrs
+F_AB_NIUC,526,526,1,Reporting Flag for Admission to NICU
+F_AB_SURFAC,527,527,1,Reporting Flag for Surfactant
+F_AB_ANTIBIO,528,528,1,Reporting Flag for Antibiotics
+F_AB_SEIZ,529,529,1,Reporting Flag for Seizures
+NO_ABNORM,531,531,1,No Abnormal Conditions Checked
+CA_ANEN,537,537,1,Anencephaly
+CA_MNSB,538,538,1,Meningomyelocele / Spina Bifida
+CA_CCHD,539,539,1,Cyanotic Congenital Heart Disease
+CA_CDH,540,540,1,Congenital Diaphragmatic Hernia
+CA_OMPH,541,541,1,Omphalocele
+CA_GAST,542,542,1,Gastroschisis
+F_CA_ANEN,543,543,1,Reporting Flag for Anencephaly
+F_CA_MENIN,544,544,1,Reporting Flag for Meningomyelocele/Spina Bifida
+F_CA_HEART,545,545,1,Reporting Flag for Cyanotic Congenital Heart Disease
+F_CA_HERNIA,546,546,1,Reporting Flag for Congenital Diaphragmatic Hernia
+F_CA_OMPHA,547,547,1,Reporting Flag for Omphalocele
+F_CA_GASTRO,548,548,1,Reporting Flag for Gastroschisis
+CA_LIMB,549,549,1,Limb Reduction Defect
+CA_CLEFT,550,550,1,Cleft Lip w/ or w/o Cleft Palate
+CA_CLPAL,551,551,1,Cleft Palate alone
+CA_DOWN,552,552,1,Down Syndrome
+CA_DISOR,553,553,1,Suspected Chromosomal Disorder
+CA_HYPO,554,554,1,Hypospadias
+F_CA_LIMB,555,555,1,Reporting Flag for Limb Reduction Defect
+F_CA_CLEFTLP,556,556,1,Reporting Flag for Cleft Lip with or without Cleft Palate0
+F_CA_CLEFT,557,557,1,Reporting Flag for Cleft Palate Alone
+F_CA_DOWNS,558,558,1,Reporting Flag for Down Syndrome
+F_CA_CHROM,559,559,1,Reporting Flag for Suspected Chromosomal Disorder
+F_CA_HYPOS,560,560,1,Reporting Flag for Hypospadias
+NO_CONGEN,561,561,1,No Congenital Anomalies Checked
+ITRAN,567,567,1,Infant Transferred
+ILIVE,568,568,1,Infant Living at Time of Report
+BFED,569,569,1,Infant Breastfed at Discharge
+F_BFED,570,570,1,Reporting Flag for Breastfed at Discharge
