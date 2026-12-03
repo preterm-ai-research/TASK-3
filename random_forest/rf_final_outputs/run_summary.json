@@ -1,0 +1,60 @@
+{
+  "feature_set": "dedup",
+  "n_train_rows": 2574259,
+  "n_validation_rows": 286029,
+  "n_columns": 73,
+  "n_variables": 21,
+  "strategy": "A: one forest on the full training partition",
+  "rf_params": {
+    "max_features": "sqrt",
+    "min_samples_leaf": "50",
+    "bootstrap": "True",
+    "class_weight": "None",
+    "n_jobs": "-1"
+  },
+  "rows_per_tree": 500000,
+  "seed": 42,
+  "full_forest_trees": 100,
+  "chunk_forest_trees": 50,
+  "chunks": 4,
+  "chunk_spearman_mean": 0.9878787878787878,
+  "chunk_spearman_min": 0.9727272727272727,
+  "seed_spearman_mean": 0.9896103896103896,
+  "mdi_vs_permutation_spearman": 0.8441558441558441,
+  "selection": {
+    "rule": "smallest k with validation PR-AUC >= best - 1 SE (downstream RF)",
+    "best_k": 18,
+    "best_pr_auc": 0.202767902309376,
+    "best_se": 0.0019364179248118,
+    "k_selected": 18,
+    "k_mean_threshold": 6,
+    "k_cumulative_90": 14,
+    "selected_variables": [
+      "RF_PPTERM",
+      "BMI",
+      "PRECARE5",
+      "RF_PHYPE",
+      "RF_PDIAB",
+      "MAGER",
+      "FAGECOMB",
+      "FEDUC",
+      "MRACEHISP",
+      "M_Ht_In",
+      "PRIORLIVE",
+      "FRACEHISP",
+      "MEDUC",
+      "RF_CESARN",
+      "DMAR",
+      "PRIORTERM",
+      "MBSTATE_REC",
+      "RF_INFTR"
+    ]
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1"
+  },
+  "created": "2026-12-03 09:27"
+}
