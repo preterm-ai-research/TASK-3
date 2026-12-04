@@ -1,0 +1,33 @@
+{
+    "method": "RFE",
+    "dataset": "dedup",
+    "initial_variables": 21,
+    "initial_columns": 73,
+    "selected_variables": 18,
+    "selected_columns": 64,
+    "variable_reduction_percent": 14.29,
+    "column_reduction_percent": 12.33,
+    "selected_k": 18,
+    "selected_variable_names": [
+        "RF_PPTERM",
+        "BMI",
+        "MAGER",
+        "FAGECOMB",
+        "RF_PHYPE",
+        "PRECARE5",
+        "M_Ht_In",
+        "RF_PDIAB",
+        "FEDUC",
+        "MRACEHISP",
+        "FRACEHISP",
+        "PRIORLIVE",
+        "MEDUC",
+        "RF_INFTR",
+        "DMAR",
+        "RF_CESARN",
+        "PRIORTERM",
+        "MBSTATE_REC"
+    ],
+    "training_time_minutes": 32.31,
+    "external_validation_used": false
+}

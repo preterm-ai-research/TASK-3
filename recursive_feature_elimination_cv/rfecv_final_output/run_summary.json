@@ -1,0 +1,33 @@
+{
+    "method": "RFECV",
+    "estimator": "RandomForestClassifier",
+    "initial_variables": 21,
+    "initial_columns": 73,
+    "n_folds": 4,
+    "selection_metric": "PR-AUC",
+    "selection_rule": "1-SE",
+    "selected_k": 18,
+    "selected_variables": [
+        "RF_PPTERM",
+        "BMI",
+        "MAGER",
+        "FAGECOMB",
+        "RF_PHYPE",
+        "PRECARE5",
+        "M_Ht_In",
+        "RF_PDIAB",
+        "FEDUC",
+        "MRACEHISP",
+        "FRACEHISP",
+        "PRIORLIVE",
+        "MEDUC",
+        "RF_INFTR",
+        "RF_CESARN",
+        "DMAR",
+        "PRIORTERM",
+        "MBSTATE_REC"
+    ],
+    "selected_columns_count": 64,
+    "best_mean_pr_auc": 0.205595988247503,
+    "threshold_1se": 0.20516082999010463
+}

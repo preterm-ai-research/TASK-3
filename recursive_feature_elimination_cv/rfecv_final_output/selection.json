@@ -1,0 +1,9 @@
+{
+    "method": "RFECV",
+    "selection_metric": "PR-AUC",
+    "selection_rule": "1-SE",
+    "best_mean_pr_auc": 0.205595988247503,
+    "standard_error_at_best": 0.0004351582573983737,
+    "threshold_1se": 0.20516082999010463,
+    "selected_k": 18
+}
