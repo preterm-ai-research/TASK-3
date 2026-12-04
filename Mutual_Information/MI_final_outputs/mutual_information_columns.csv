@@ -1,0 +1,74 @@
+feature,variable,concept,type,rank,mi_mm,selected,selected_99pct,feature_set
+cat__RF_PPTERM_N,RF_PPTERM,Previous preterm birth,one-hot,1,0.006102053129681708,True,True,dedup
+cat__RF_PPTERM_U,RF_PPTERM,Previous preterm birth,one-hot,1,0.006102053129681708,True,True,dedup
+cat__RF_PPTERM_Y,RF_PPTERM,Previous preterm birth,one-hot,1,0.006102053129681708,True,True,dedup
+cat__RF_PHYPE_N,RF_PHYPE,Pre-pregnancy hypertension,one-hot,2,0.0023855299483369636,True,True,dedup
+cat__RF_PHYPE_U,RF_PHYPE,Pre-pregnancy hypertension,one-hot,2,0.0023855299483369636,True,True,dedup
+cat__RF_PHYPE_Y,RF_PHYPE,Pre-pregnancy hypertension,one-hot,2,0.0023855299483369636,True,True,dedup
+cat__PRECARE5_1,PRECARE5,Month prenatal care began,one-hot,3,0.002045478437896712,True,True,dedup
+cat__PRECARE5_2,PRECARE5,Month prenatal care began,one-hot,3,0.002045478437896712,True,True,dedup
+cat__PRECARE5_3,PRECARE5,Month prenatal care began,one-hot,3,0.002045478437896712,True,True,dedup
+cat__PRECARE5_4,PRECARE5,Month prenatal care began,one-hot,3,0.002045478437896712,True,True,dedup
+cat__PRECARE5_5,PRECARE5,Month prenatal care began,one-hot,3,0.002045478437896712,True,True,dedup
+cat__FRACEHISP_1,FRACEHISP,Father's race / Hispanic origin,one-hot,4,0.0018679408637436513,True,True,dedup
+cat__FRACEHISP_2,FRACEHISP,Father's race / Hispanic origin,one-hot,4,0.0018679408637436513,True,True,dedup
+cat__FRACEHISP_3,FRACEHISP,Father's race / Hispanic origin,one-hot,4,0.0018679408637436513,True,True,dedup
+cat__FRACEHISP_4,FRACEHISP,Father's race / Hispanic origin,one-hot,4,0.0018679408637436513,True,True,dedup
+cat__FRACEHISP_5,FRACEHISP,Father's race / Hispanic origin,one-hot,4,0.0018679408637436513,True,True,dedup
+cat__FRACEHISP_6,FRACEHISP,Father's race / Hispanic origin,one-hot,4,0.0018679408637436513,True,True,dedup
+cat__FRACEHISP_7,FRACEHISP,Father's race / Hispanic origin,one-hot,4,0.0018679408637436513,True,True,dedup
+cat__FRACEHISP_8,FRACEHISP,Father's race / Hispanic origin,one-hot,4,0.0018679408637436513,True,True,dedup
+cat__FRACEHISP_9,FRACEHISP,Father's race / Hispanic origin,one-hot,4,0.0018679408637436513,True,True,dedup
+cat__FEDUC_1,FEDUC,Father's education,one-hot,5,0.001787308753764989,True,True,dedup
+cat__FEDUC_2,FEDUC,Father's education,one-hot,5,0.001787308753764989,True,True,dedup
+cat__FEDUC_3,FEDUC,Father's education,one-hot,5,0.001787308753764989,True,True,dedup
+cat__FEDUC_4,FEDUC,Father's education,one-hot,5,0.001787308753764989,True,True,dedup
+cat__FEDUC_5,FEDUC,Father's education,one-hot,5,0.001787308753764989,True,True,dedup
+cat__FEDUC_6,FEDUC,Father's education,one-hot,5,0.001787308753764989,True,True,dedup
+cat__FEDUC_7,FEDUC,Father's education,one-hot,5,0.001787308753764989,True,True,dedup
+cat__FEDUC_8,FEDUC,Father's education,one-hot,5,0.001787308753764989,True,True,dedup
+cat__FEDUC_9,FEDUC,Father's education,one-hot,5,0.001787308753764989,True,True,dedup
+cat__RF_PDIAB_N,RF_PDIAB,Pre-pregnancy diabetes,one-hot,6,0.0016829458496185352,True,True,dedup
+cat__RF_PDIAB_U,RF_PDIAB,Pre-pregnancy diabetes,one-hot,6,0.0016829458496185352,True,True,dedup
+cat__RF_PDIAB_Y,RF_PDIAB,Pre-pregnancy diabetes,one-hot,6,0.0016829458496185352,True,True,dedup
+num__BMI,BMI,Body size,numeric,7,0.0015987706080504865,True,True,dedup
+cat__MRACEHISP_1,MRACEHISP,Mother's race / Hispanic origin,one-hot,8,0.0014879392090478896,True,True,dedup
+cat__MRACEHISP_2,MRACEHISP,Mother's race / Hispanic origin,one-hot,8,0.0014879392090478896,True,True,dedup
+cat__MRACEHISP_3,MRACEHISP,Mother's race / Hispanic origin,one-hot,8,0.0014879392090478896,True,True,dedup
+cat__MRACEHISP_4,MRACEHISP,Mother's race / Hispanic origin,one-hot,8,0.0014879392090478896,True,True,dedup
+cat__MRACEHISP_5,MRACEHISP,Mother's race / Hispanic origin,one-hot,8,0.0014879392090478896,True,True,dedup
+cat__MRACEHISP_6,MRACEHISP,Mother's race / Hispanic origin,one-hot,8,0.0014879392090478896,True,True,dedup
+cat__MRACEHISP_7,MRACEHISP,Mother's race / Hispanic origin,one-hot,8,0.0014879392090478896,True,True,dedup
+cat__MRACEHISP_8,MRACEHISP,Mother's race / Hispanic origin,one-hot,8,0.0014879392090478896,True,True,dedup
+num__RF_CESARN,RF_CESARN,Previous cesarean,numeric,9,0.0013096425200525101,True,True,dedup
+num__PRIORLIVE,PRIORLIVE,Prior births / birth order,numeric,10,0.001046400625689853,True,True,dedup
+cat__DMAR_1.0,DMAR,Marital status,one-hot,11,0.0010204041761531233,True,True,dedup
+cat__DMAR_2.0,DMAR,Marital status,one-hot,11,0.0010204041761531233,True,True,dedup
+num__FAGECOMB,FAGECOMB,Father's age,numeric,12,0.0009606768785681706,True,True,dedup
+cat__MEDUC_1,MEDUC,Mother's education,one-hot,13,0.0009505875638504758,True,True,dedup
+cat__MEDUC_2,MEDUC,Mother's education,one-hot,13,0.0009505875638504758,True,True,dedup
+cat__MEDUC_3,MEDUC,Mother's education,one-hot,13,0.0009505875638504758,True,True,dedup
+cat__MEDUC_4,MEDUC,Mother's education,one-hot,13,0.0009505875638504758,True,True,dedup
+cat__MEDUC_5,MEDUC,Mother's education,one-hot,13,0.0009505875638504758,True,True,dedup
+cat__MEDUC_6,MEDUC,Mother's education,one-hot,13,0.0009505875638504758,True,True,dedup
+cat__MEDUC_7,MEDUC,Mother's education,one-hot,13,0.0009505875638504758,True,True,dedup
+cat__MEDUC_8,MEDUC,Mother's education,one-hot,13,0.0009505875638504758,True,True,dedup
+cat__MEDUC_9,MEDUC,Mother's education,one-hot,13,0.0009505875638504758,True,True,dedup
+num__PRIORTERM,PRIORTERM,Prior births / birth order,numeric,14,0.0008303232066340313,True,True,dedup
+num__MAGER,MAGER,Mother's age,numeric,15,0.000798794762549214,True,True,dedup
+num__PRIORDEAD,PRIORDEAD,Prior births / birth order,numeric,16,0.0004611887373231028,True,True,dedup
+cat__RF_INFTR_N,RF_INFTR,Infertility treatment,one-hot,17,0.0004517831214554974,True,True,dedup
+cat__RF_INFTR_U,RF_INFTR,Infertility treatment,one-hot,17,0.0004517831214554974,True,True,dedup
+cat__RF_INFTR_Y,RF_INFTR,Infertility treatment,one-hot,17,0.0004517831214554974,True,True,dedup
+cat__RF_ARTEC_N,RF_ARTEC,Assisted reproductive technology,one-hot,18,0.00044883741113338737,True,True,dedup
+cat__RF_ARTEC_U,RF_ARTEC,Assisted reproductive technology,one-hot,18,0.00044883741113338737,True,True,dedup
+cat__RF_ARTEC_X,RF_ARTEC,Assisted reproductive technology,one-hot,18,0.00044883741113338737,True,True,dedup
+cat__RF_ARTEC_Y,RF_ARTEC,Assisted reproductive technology,one-hot,18,0.00044883741113338737,True,True,dedup
+cat__RF_FEDRG_N,RF_FEDRG,Fertility-enhancing drugs,one-hot,19,0.00044673451068910885,True,False,dedup
+cat__RF_FEDRG_U,RF_FEDRG,Fertility-enhancing drugs,one-hot,19,0.00044673451068910885,True,False,dedup
+cat__RF_FEDRG_X,RF_FEDRG,Fertility-enhancing drugs,one-hot,19,0.00044673451068910885,True,False,dedup
+cat__RF_FEDRG_Y,RF_FEDRG,Fertility-enhancing drugs,one-hot,19,0.00044673451068910885,True,False,dedup
+num__M_Ht_In,M_Ht_In,Body size,numeric,20,0.0002816600196598269,True,False,dedup
+cat__MBSTATE_REC_1,MBSTATE_REC,Mother's birthplace,one-hot,21,0.00015899117009288312,True,False,dedup
+cat__MBSTATE_REC_2,MBSTATE_REC,Mother's birthplace,one-hot,21,0.00015899117009288312,True,False,dedup
+cat__MBSTATE_REC_3,MBSTATE_REC,Mother's birthplace,one-hot,21,0.00015899117009288312,True,False,dedup

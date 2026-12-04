@@ -1,0 +1,134 @@
+{
+  "method": "Mutual Information (filter)",
+  "feature_set": "dedup",
+  "n_train_rows": 2574259,
+  "n_validation_rows_not_used": 286029,
+  "n_columns": 73,
+  "n_variables": 21,
+  "split": {
+    "source": "/content/drive/MyDrive/ Preterm_Birth_Project/random_forest_feature_selection/01_split/split_assignment.npy",
+    "split_sha256": "50d522d24fcb3d9614769bd2eb79ffdb06a80a5b1217c948b2f8673f16d5991e",
+    "seed": 42
+  },
+  "estimator": "plug-in MI per variable from the contingency table (nats), Miller\u2013Madow corrected; one-hot groups -> category, numeric -> exact values if <= 64 distinct, else 20 quantile bins fitted on training rows",
+  "target_entropy_nats": 0.3334367526971536,
+  "stability": {
+    "chunk_spearman_mean": 0.9850649350649351,
+    "chunk_spearman_min": 0.974025974025974,
+    "chunk_kendall_mean": 0.9269841269841271,
+    "full_vs_chunk_mean_spearman": 1.0,
+    "topk": [
+      {
+        "k": 3,
+        "mean_jaccard": 1.0,
+        "nogueira": 1.0
+      },
+      {
+        "k": 5,
+        "mean_jaccard": 0.8333333333333334,
+        "nogueira": 0.86875
+      },
+      {
+        "k": 8,
+        "mean_jaccard": 1.0,
+        "nogueira": 1.0
+      },
+      {
+        "k": 10,
+        "mean_jaccard": 0.8787878787878789,
+        "nogueira": 0.8727272727272728
+      },
+      {
+        "k": 15,
+        "mean_jaccard": 1.0,
+        "nogueira": 1.0
+      }
+    ]
+  },
+  "k_selection": {
+    "primary": {
+      "rule": "smallest k with mean 4-fold CV PR-AUC >= best - 1 SE (downstream RF); folds = training chunks; validation not used",
+      "best_k": 21,
+      "best_pr_auc": 0.20387440808243243,
+      "best_se": 0.0003010182002190555,
+      "k_selected": 21,
+      "k_selected_if_logreg": 21,
+      "fold_top_k_equal_to_final": true,
+      "selected_variables": [
+        "RF_PPTERM",
+        "RF_PHYPE",
+        "PRECARE5",
+        "FRACEHISP",
+        "FEDUC",
+        "RF_PDIAB",
+        "BMI",
+        "MRACEHISP",
+        "RF_CESARN",
+        "PRIORLIVE",
+        "DMAR",
+        "FAGECOMB",
+        "MEDUC",
+        "PRIORTERM",
+        "MAGER",
+        "PRIORDEAD",
+        "RF_INFTR",
+        "RF_ARTEC",
+        "RF_FEDRG",
+        "M_Ht_In",
+        "MBSTATE_REC"
+      ],
+      "n_selected_columns": 73
+    },
+    "secondary_post_hoc": {
+      "rule": "smallest k with mean CV PR-AUC >= 99% of best (downstream RF)",
+      "note": "added after seeing the CV curve; reported as a secondary, post-hoc subset",
+      "k": 18,
+      "variables": [
+        "RF_PPTERM",
+        "RF_PHYPE",
+        "PRECARE5",
+        "FRACEHISP",
+        "FEDUC",
+        "RF_PDIAB",
+        "BMI",
+        "MRACEHISP",
+        "RF_CESARN",
+        "PRIORLIVE",
+        "DMAR",
+        "FAGECOMB",
+        "MEDUC",
+        "PRIORTERM",
+        "MAGER",
+        "PRIORDEAD",
+        "RF_INFTR",
+        "RF_ARTEC"
+      ],
+      "n_columns": 65
+    }
+  },
+  "downstream_models": {
+    "rf": {
+      "n_estimators": 100,
+      "max_samples": 200000,
+      "max_features": "sqrt",
+      "min_samples_leaf": "50",
+      "bootstrap": "True",
+      "class_weight": "None",
+      "n_jobs": "-1"
+    },
+    "logreg": {
+      "max_iter": 2000
+    },
+    "train_rows_per_fold": 500000
+  },
+  "validation_used": false,
+  "test_used": false,
+  "seed": 42,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1"
+  },
+  "created": "2026-12-04 12:34"
+}
