@@ -1,0 +1,22 @@
+﻿variable,L1,MI,RF,RFE,RFECV,selection_count,selected_by,common_to_all
+BMI,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+DMAR,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+FAGECOMB,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+FEDUC,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+FRACEHISP,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+MAGER,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+MBSTATE_REC,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+MEDUC,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+MRACEHISP,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+M_Ht_In,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+PRECARE5,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+PRIORDEAD,True,True,False,False,False,2,"L1, MI",False
+PRIORLIVE,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+PRIORTERM,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+RF_ARTEC,True,True,False,False,False,2,"L1, MI",False
+RF_CESARN,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+RF_FEDRG,True,True,False,False,False,2,"L1, MI",False
+RF_INFTR,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+RF_PDIAB,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+RF_PHYPE,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
+RF_PPTERM,True,True,True,True,True,5,"L1, MI, RF, RFE, RFECV",True
