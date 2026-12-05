@@ -1,8 +1,8 @@
-\# Feature Selection Comparison
+# Feature Selection Comparison
 
 
 
-\## 1. Objective
+## 1. Objective
 
 
 
@@ -12,21 +12,21 @@ This folder contains the results and documentation of the comparison of five aut
 
 The comparison aims to:
 
-\- Identify variables selected by all five methods.
+- Identify variables selected by all five methods.
 
-\- Identify variables selected by only some methods.
+- Identify variables selected by only some methods.
 
-\- Compare the number of selected original variables.
+- Compare the number of selected original variables.
 
-\- Summarize the similarities, differences and methodological limitations.
-
-
-
-The target variable is `preterm\_birth` (1 = preterm, 0 = term).
+- Summarize the similarities, differences and methodological limitations.
 
 
 
-\## 2. Methods Compared
+The target variable is `preterm_birth` (1 = preterm, 0 = term).
+
+
+
+## 2. Methods Compared
 
 
 
@@ -54,7 +54,7 @@ All methods start from the same eligible set of 21 original variables, represent
 
 
 
-\## 3. Number of Selected Variables
+## 3. Number of Selected Variables
 
 
 
@@ -78,49 +78,49 @@ L1 and Mutual Information retained all 21 original variables. Random Forest, RFE
 
 
 
-\## 4. Agreement Between Methods
+## 4. Agreement Between Methods
 
 
 
-A total of \*\*18 variables were selected by all five methods\*\*, representing 85.71% of the initial variables:
+A total of **18 variables were selected by all five methods**, representing 85.71% of the initial variables:
 
 
 
-\- `BMI`
+- `BMI`
 
-\- `DMAR`
+- `DMAR`
 
-\- `FAGECOMB`
+- `FAGECOMB`
 
-\- `FEDUC`
+- `FEDUC`
 
-\- `FRACEHISP`
+- `FRACEHISP`
 
-\- `MAGER`
+- `MAGER`
 
-\- `MBSTATE\_REC`
+- `MBSTATE_REC`
 
-\- `MEDUC`
+- `MEDUC`
 
-\- `MRACEHISP`
+- `MRACEHISP`
 
-\- `M\_Ht\_In`
+- `M_Ht_In`
 
-\- `PRECARE5`
+- `PRECARE5`
 
-\- `PRIORLIVE`
+- `PRIORLIVE`
 
-\- `PRIORTERM`
+- `PRIORTERM`
 
-\- `RF\_CESARN`
+- `RF_CESARN`
 
-\- `RF\_INFTR`
+- `RF_INFTR`
 
-\- `RF\_PDIAB`
+- `RF_PDIAB`
 
-\- `RF\_PHYPE`
+- `RF_PHYPE`
 
-\- `RF\_PPTERM`
+- `RF_PPTERM`
 
 
 
@@ -128,11 +128,11 @@ Three variables were selected only by L1 and Mutual Information:
 
 
 
-\- `PRIORDEAD`
+- `PRIORDEAD`
 
-\- `RF\_ARTEC`
+- `RF_ARTEC`
 
-\- `RF\_FEDRG`
+- `RF_FEDRG`
 
 
 
@@ -140,7 +140,7 @@ No variables were selected by exactly three or four methods.
 
 
 
-\## 5. Interpretation
+## 5. Interpretation
 
 
 
@@ -156,25 +156,25 @@ However, agreement between methods does not establish causality or clinical rele
 
 
 
-\## 6. Methodological Considerations and Limitations
+## 6. Methodological Considerations and Limitations
 
 
 
-\- Random Forest used the internal validation partition's PR-AUC to determine the selected number of variables (K = 18). This is a deviation from the project's strict rule that validation data should not be used for feature selection.
+- Random Forest used the internal validation partition's PR-AUC to determine the selected number of variables (K = 18). This is a deviation from the project's strict rule that validation data should not be used for feature selection.
 
-\- RFE used a predefined K = 18 to match RFECV; it did not independently optimize the number of variables.
+- RFE used a predefined K = 18 to match RFECV; it did not independently optimize the number of variables.
 
-\- L1 selected K = 21 among the tested values satisfying its one-standard-error rule. This does not establish that 21 is globally optimal.
+- L1 selected K = 21 among the tested values satisfying its one-standard-error rule. This does not establish that 21 is globally optimal.
 
-\- The secondary 99%-of-best Mutual Information result is post-hoc and is not the primary MI result.
+- The secondary 99%-of-best Mutual Information result is post-hoc and is not the primary MI result.
 
-\- Feature selection identifies statistical associations, not causal effects.
+- Feature selection identifies statistical associations, not causal effects.
 
-\- The availability of variables such as `PRECARE5` at the intended first-prenatal-visit prediction time requires careful review.
+- The availability of variables such as `PRECARE5` at the intended first-prenatal-visit prediction time requires careful review.
 
 
 
-\## 7. Files in This Folder
+## 7. Files in This Folder
 
 
 
@@ -182,15 +182,15 @@ However, agreement between methods does not establish causality or clinical rele
 
 |---|---|
 
-| `feature\_selection\_comparison.csv` | Variable-level comparison showing whether each method selected each original variable, the selection count and the methods selecting it |
+| `feature_selection_comparison.csv` | Variable-level comparison showing whether each method selected each original variable, the selection count and the methods selecting it |
 
-| `feature\_selection\_comparison\_report.md` | Detailed report describing the methods, results, agreement, interpretation and methodological limitations |
+| `feature_selection_comparison_report.md` | Detailed report describing the methods, results, agreement, interpretation and methodological limitations |
 
 | `README.md` | Overview and documentation of the feature-comparison work |
 
 
 
-\## 8. Tools
+## 8. Tools
 
 
 
